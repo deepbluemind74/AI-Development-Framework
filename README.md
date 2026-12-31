@@ -21,6 +21,6 @@ This is a user-owned policy package, not an installed agent or a security enforc
 - DECISION_INDEX.md — traceability of every interview decision.
 - VALIDATION.md — package checks and limitations.
 
-Use English for technical documentation, source identifiers and code comments; German for user communication and progress summaries. Default software licensing is proprietary, with actual terms confirmed by Marco. The framework itself defines no new redistribution license.
+Use English for technical documentation, source identifiers and code comments; German for user communication and progress summaries. Projects developed with this framework default to proprietary licensing, with actual terms confirmed by Marco. The framework itself is released under the [MIT License](LICENSE).
 
 The policies are instructions, not a bypass for platform sandboxing, actual tool authorization, or provider limits. Keep them private where needed. Never assume a model/tool is available based on a filename.
