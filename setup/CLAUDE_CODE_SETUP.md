@@ -1,0 +1,4 @@
+# Claude Code setup
+Source: https://code.claude.com/docs/de/claude-directory
+Follow SETUP.md and copy CLAUDE.md to project root. Optional global bootstrap in user Claude Code instruction file (normally ~/.claude/CLAUDE.md; verify active setup first). Keep instructions concise; do not bulk-import policy files. Claude Code supports role definitions in .claude/agents/ as documented; this package deliberately does not install runnable definitions or permission profiles. Use role assignment contract in AGENT_POLICY.md and only actual available approved model/agent settings. If using a custom role, reviewer must be read-only by actual tool scope where supported; no nested delegation. Never auto-enable elevated permissions.
+Open fresh session from project root, request ADF version, path, approved scope, and plan; verify loaded files and ask before actions. Model aliases and available effort depend on client/provider; no guarantees.

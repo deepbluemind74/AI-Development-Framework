@@ -1,0 +1,2 @@
+# Gemini CLI — ADF entrypoint
+Read .ai/MASTER_INSTRUCTIONS.md via an approved tool and the relevant policies on demand. Do not import every module into automatic context. If missing/unapproved, ask for the file/access. Check project permissions/status; use approved actual Gemini model, subagent and effort features only, no nested delegation, never simulate an independent review. Tool policy/sandbox remains binding; do not modify settings without approval. German communication, English code/docs. Never claim unexecuted tests passed or change ADF without Marco's approval.

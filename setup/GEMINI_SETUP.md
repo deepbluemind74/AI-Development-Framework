@@ -1,0 +1,4 @@
+# Gemini CLI setup
+Sources: https://geminicli.com/docs/cli/gemini-md/ and https://geminicli.com/docs/core/
+Follow SETUP.md; copy GEMINI.md to project root. Optional global bootstrap in ~/.gemini/GEMINI.md after inspecting existing contents. Hierarchical context may include other files; check using /memory show in the supported CLI and reload/restart as documented (/memory reload where available). Do not use blanket imports or change context.fileName to load overlapping copies unnecessarily. Keep policies on demand; verify actual approved tools/models and supported subagents; don't assume all Gemini products share CLI mechanisms.
+Check ADF version, approved scopes and the project paths in a fresh session before modifications. If using non-CLI Gemini, provide the core and relevant files as context manually; no assumed local disk access.

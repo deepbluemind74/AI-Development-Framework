@@ -1,0 +1,4 @@
+# ADF project entrypoint (Codex and AGENTS-aware agents)
+Follow actual platform permissions and owner approvals. Before tool use obtain project tool/action/model/path approvals; no assumption that available means permitted.
+Read the authoritative core at .ai/MASTER_INSTRUCTIONS.md using an approved read mechanism, and load only relevant policy modules. If no approved mechanism exists, ask for the file/permission. Read project's approved requirements, permissions and status as relevant; never fabricate verification or independent review. Current explicit owner instructions and actual platform constraints apply; resolve material conflict with owner. No policy modifications without Marco's explicit authorization.
+German communication; English code/docs. No out-of-scope work, unapproved installs or public release. Keep this entrypoint short.

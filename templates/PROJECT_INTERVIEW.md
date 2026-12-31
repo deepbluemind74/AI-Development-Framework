@@ -1,0 +1,16 @@
+# Project interview
+- Owner/project/version:
+- Goal / users / user journeys:
+- Project folder (owner-selected):
+- Existing repository? current version:
+- Target platforms/architectures:
+- Candidate languages/toolchains and tradeoffs:
+- Owner language choice:
+- GUI / distribution / integrations:
+- MUST / SHOULD / COULD / OUT OF SCOPE:
+- Nonfunctional requirements (security/performance/accessibility/portability):
+- Constraints, budget, approvals, approved providers/models:
+- Size XS/S/M/L, feasibility triggers and risks:
+- Proposed layout and phases:
+- Acceptance criteria and owner approval gates:
+- Owner decision, date, unresolved questions:
